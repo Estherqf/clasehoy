@@ -1,0 +1,84 @@
+/* --- Base Energética --- */
+body {
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    min-height: 100vh;
+    color: #333;
+}
+
+.main-wrapper {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.card {
+    display: inline-block;
+    width: 500px; /* Un poco más ancha para los nuevos campos */
+    background: #ffffff;
+    border-radius: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    padding: 40px;
+    text-align: left;
+    position: relative;
+    border-bottom: 8px solid #FF007A;
+}
+
+/* --- Tipografía --- */
+h2 { color: #6a11cb; font-size: 30px; text-align: center; margin-top: 0; }
+.subtitle { text-align: center; color: #777; margin-bottom: 25px; }
+
+/* --- Inputs y Formulario --- */
+.form-group { margin-bottom: 18px; }
+.col-50 { display: inline-block; width: 48%; vertical-align: top; }
+
+label { 
+    display: block; 
+    font-size: 13px; 
+    font-weight: 700; 
+    margin-bottom: 5px; 
+    color: #2575fc;
+    padding-left: 5px;
+}
+
+input, select {
+    width: 92%;
+    padding: 12px 15px;
+    border: 2px solid #f0f0f0;
+    border-radius: 15px;
+    background: #f9f9f9;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #00F5FF;
+    background: #fff;
+    transform: scale(1.02);
+}
+
+/* --- Botones Píldora --- */
+.btn-block {
+    width: 100%;
+    padding: 16px;
+    background: #FF007A;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(255, 0, 122, 0.4);
+    transition: 0.3s;
+    text-transform: uppercase;
+}
+
+.btn-block:hover {
+    background: #00F5FF;
+    color: #333;
+    box-shadow: 0 5px 20px rgba(0, 245, 255, 0.5);
+}
+
+.card-footer { text-align: center; margin-top: 20px; }
+.link { color: #6a11cb; text-decoration: none; font-weight: 600; }
